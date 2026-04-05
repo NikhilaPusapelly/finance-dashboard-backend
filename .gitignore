@@ -1,0 +1,10 @@
+# Database files
+finance.db
+finance.db-shm
+finance.db-wal
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
